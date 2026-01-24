@@ -5,11 +5,11 @@ https://github.com/The-Waitlisters/CampusGuide/issues
 
 ## PERSONAS
 
-<img width="994" height="1005" alt="image" src="https://github.com/user-attachments/assets/79d7b712-1ba2-4fcc-8a30-b83bde352a1b" />
+<img width="938" height="1065" alt="image" src="https://github.com/user-attachments/assets/aaa55d59-4271-44ed-9e04-873d93ce63ac" />
 
-<img width="938" height="1065" alt="image" src="https://github.com/user-attachments/assets/9c8d26a0-e484-4111-bac9-d7332545b802" />
+<img width="938" height="1065" alt="image" src="https://github.com/user-attachments/assets/49c54c9d-65d3-439e-891e-4d008483a2c9" />
 
-<img width="936" height="1068" alt="image" src="https://github.com/user-attachments/assets/f5bf1eb4-d70d-4b1d-b159-fd3164941ac6" />
+<img width="938" height="1065" alt="image" src="https://github.com/user-attachments/assets/03adc146-755d-4551-9290-d0232b7f8d98" />
 
-<img width="918" height="1088" alt="image" src="https://github.com/user-attachments/assets/4564ccab-28a6-4ea3-92ea-46ebe97a493b" />
+<img width="938" height="1065" alt="image" src="https://github.com/user-attachments/assets/946570aa-e3d4-4e22-be4e-49bb2b3b58e3" />
 
