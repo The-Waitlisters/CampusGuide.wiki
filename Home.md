@@ -5,8 +5,11 @@ https://github.com/The-Waitlisters/CampusGuide/issues
 
 ## PERSONAS
 
-<img width="994" height="1005" alt="image" src="https://github.com/user-attachments/assets/5b437f92-fba7-4376-a115-6e875e92eb43" />
+<img width="994" height="1005" alt="image" src="https://github.com/user-attachments/assets/03c874bd-1f30-4543-8b93-348aff0cf6e3" />
+
 <img width="958" height="1043" alt="image" src="https://github.com/user-attachments/assets/60217436-b593-4de8-9256-dec146094425" />
+
 <img width="936" height="1068" alt="image" src="https://github.com/user-attachments/assets/25b6918d-641a-49dc-a129-3c678a6c6791" />
+
 <img width="918" height="1088" alt="image" src="https://github.com/user-attachments/assets/3ae39203-d494-4395-bc11-37efa35e7580" />
 
