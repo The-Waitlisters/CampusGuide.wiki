@@ -3,6 +3,18 @@ For the Backlog you should provide in your wiki page a GitHub link that lists al
 stories
 https://github.com/The-Waitlisters/CampusGuide/issues
 
+## DIAGRAMS
+### Component Diagram
+
+<img width="1152" height="596" alt="image" src="https://github.com/user-attachments/assets/a30d07e5-c0a9-43ca-8d9e-cf5f5e38f051" />
+
+### Domain Model
+
+<img width="901" height="721" alt="image" src="https://github.com/user-attachments/assets/3fa47488-d927-4b5c-9d81-0d80e282a235" />
+
+## MOCKUPS
+insert here
+
 ## PERSONAS
 
 <img width="938" height="1065" alt="image" src="https://github.com/user-attachments/assets/aaa55d59-4271-44ed-9e04-873d93ce63ac" />
@@ -12,15 +24,6 @@ https://github.com/The-Waitlisters/CampusGuide/issues
 <img width="938" height="1065" alt="image" src="https://github.com/user-attachments/assets/03adc146-755d-4551-9290-d0232b7f8d98" />
 
 <img width="938" height="1065" alt="image" src="https://github.com/user-attachments/assets/946570aa-e3d4-4e22-be4e-49bb2b3b58e3" />
-
-## DIAGRAMS
-### Component Diagram
-
-<img width="1152" height="596" alt="image" src="https://github.com/user-attachments/assets/a30d07e5-c0a9-43ca-8d9e-cf5f5e38f051" />
-
-### Domain Model
-
-<img width="901" height="721" alt="image" src="https://github.com/user-attachments/assets/3fa47488-d927-4b5c-9d81-0d80e282a235" />
 
 
 
