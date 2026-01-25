@@ -19,6 +19,8 @@ User Stories
 
 [EPIC 5: Indoor directions](https://github.com/The-Waitlisters/CampusGuide/issues?q=is%3Aissue%20in%3Atitle%20%22US-5%22)
 
+[EPIC 6: Outdoor Points of interest](https://github.com/The-Waitlisters/CampusGuide/issues?q=is%3Aissue%20in%3Atitle%20%22US-6%22)
+
 ## DIAGRAMS
 ### Component Diagram
 
