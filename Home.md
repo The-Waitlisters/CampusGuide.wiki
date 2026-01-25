@@ -31,7 +31,8 @@ User Stories
 <img width="901" height="721" alt="image" src="https://github.com/user-attachments/assets/3fa47488-d927-4b5c-9d81-0d80e282a235" />
 
 ## MOCKUPS
-insert here
+
+<img width="235" height="470" alt="image" src="https://github.com/user-attachments/assets/1b7c2100-1c5c-4e05-b572-2fcd4033008e" />
 
 ## PERSONAS
 
