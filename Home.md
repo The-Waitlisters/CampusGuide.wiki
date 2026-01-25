@@ -40,7 +40,7 @@ Above mockup demonstrates user stories [US-1.1](https://github.com/The-Waitliste
 
 Slight tweak to demonstrate [US-1.4](https://github.com/The-Waitlisters/CampusGuide/issues/10)
 
-<img width="200" height="401" alt="image" src="https://github.com/user-attachments/assets/4c7fe1d0-0810-4b25-a8ba-2960ed5662ea" />
+<img width="198" height="400" alt="image" src="https://github.com/user-attachments/assets/60ae3afa-87f6-4922-822f-b9a7379037fa" />
 
 Demonstrate [US-1.5](https://github.com/The-Waitlisters/CampusGuide/issues/11)
 
