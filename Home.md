@@ -3,7 +3,7 @@
 User Stories
 
 
-[All User Stories](https://github.com/The-Waitlisters/CampusGuide/issues?q=is%3Aissue)
+[All User Stories](https://github.com/The-Waitlisters/CampusGuide/issues?q=is%3Aissue%20in%3Atitle%20%22US-%22)
 
 [EPIC 1: Explore the campus map](https://github.com/The-Waitlisters/CampusGuide/issues?q=is%3Aissue%20in%3Atitle%20%22US-1%22)
 
