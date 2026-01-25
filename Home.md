@@ -42,7 +42,7 @@ Slight tweak to demonstrate [US-1.4](https://github.com/The-Waitlisters/CampusGu
 
 <img width="200" height="401" alt="image" src="https://github.com/user-attachments/assets/4c7fe1d0-0810-4b25-a8ba-2960ed5662ea" />
 
-Demonstrate [US-1.4](https://github.com/The-Waitlisters/CampusGuide/issues/11)
+Demonstrate [US-1.5](https://github.com/The-Waitlisters/CampusGuide/issues/11)
 
 ## PERSONAS
 
