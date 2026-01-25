@@ -1,3 +1,7 @@
+## INTRODUCTION
+
+A campus guide for Concordia University (both SGW and Loyola campuses) fully equipped with directions to every room and building in the university. This guide will serve to help users discern university buildings from non-university buildings and find rooms and buildings that may not be easy to reach or find. Ideal for students (accessibility options available for people with disabilities), staff and visitors.
+
 ## BACKLOG
 
 User Stories
