@@ -34,6 +34,16 @@ User Stories
 
 <img width="235" height="470" alt="image" src="https://github.com/user-attachments/assets/1b7c2100-1c5c-4e05-b572-2fcd4033008e" />
 
+Above mockup demonstrates user stories [US-1.1](https://github.com/The-Waitlisters/CampusGuide/issues/7), [US-1.2](https://github.com/The-Waitlisters/CampusGuide/issues/8), and [US-1.3](https://github.com/The-Waitlisters/CampusGuide/issues/9)
+
+<img width="200" height="401" alt="image" src="https://github.com/user-attachments/assets/4c7fe1d0-0810-4b25-a8ba-2960ed5662ea" />
+
+Slight tweak to demonstrate [US-1.4](https://github.com/The-Waitlisters/CampusGuide/issues/10)
+
+<img width="200" height="401" alt="image" src="https://github.com/user-attachments/assets/4c7fe1d0-0810-4b25-a8ba-2960ed5662ea" />
+
+Demonstrate [US-1.4](https://github.com/The-Waitlisters/CampusGuide/issues/11)
+
 ## PERSONAS
 
 <img width="938" height="1065" alt="image" src="https://github.com/user-attachments/assets/aaa55d59-4271-44ed-9e04-873d93ce63ac" />
