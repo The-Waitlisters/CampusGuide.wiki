@@ -1,0 +1,156 @@
+### **January 29, 2026**
+
+A lot of documentation (prof cares more about this)
+
+PO cares more about the product itself
+
+3 things:
+* mockups
+* personas
+* retro
+
+
+meeting minutes (need to do these in the future.)
+
+
+See the raw data
+* Who suggested the ideas
+* Who gave a thumbs-up
+* PO talks to a few students
+
+* Retro have oppourtunity to see
+
+
+
+
+
+
+meeting all together.
+
+Feedback:
+* Mockup should look closer to what the app should be later.
+
+* | separators,
+
+One mockup for many user stories is a red flag.
+
+With screenshots, easier to see that something is missing.
+
+We don't have a corresponding Loyola screenshot.
+
+
+Highlight entire building is good.
+
+Button to find yourself (reset)
+
+
+PO wants to visualize what the app is going to be like.
+
+Mockups are meant to be.
+
+If you keep scrolling until you hit loyola, and then hit loyola toggle, what happens?
+
+2 alternatives:
+* Limit the map when you're in the campus (how far you can go)
+* React when scrolling towards loyola.
+
+We need to consider more edge cases like the above.
+
+Higher level: Our team is building a product.
+
+Course requirements is tomake an app, like everybody else.
+
+How can we make our app unique. How do we make users prefer our app over others. Give it a touch.
+
+If this was the final product, PO would think we thought out of the box, but not in a good way.
+
+We should make our app much less boring.
+
+When highlighting, put a shade over the entire building, show that its selected. Distinguish visually.
+
+We put obvious info.
+* SGW is already there
+* address is implied and takes up a lot of space
+* "putrid smell" thing could be our branding. Maybe show the quality of how good it is for studying. This might make it more unique.
+
+Missing:
+* Opening hours
+* Accessible
+* Access to metro?
+* Expand to show the address, it takes too much space at the moment.
+
+One real feature missing in mockup: Button to reset position.
+
+Path to find branding opportunity. In the info about the buildings.
+
+What's the app's purpose? Just a Google maps but using Concordia?
+
+Details about rooms.
+* Are there tables etc.
+* "Oh I know an app that has this info", the selling point.
+
+* Show the club buildings (they're currently not highlighted.)
+
+
+Visitor: 
+* might want to find a hotel
+
+Student already knows where everything is.
+
+Accessibility: Might not be able to read as well. Or not being able to read in English.
+
+Personas are important to the PO. These personas are a commitment to the team. PO will roleplay them when judging our app.
+
+Visitor being a one-time user. What does that mean. How can we make the app more useful for them.
+* No account sign-up (shouldn't be any friction) --> guest mode
+
+* When adding the class schedule stuff later, we should make sure that stuff doesn't clutter for the visitor.
+
+* Add a grad student (they have different goals). They might have group/department meetings. Events. Depending on the course, might have to go back and forst from one campus to the other. (example: biology might have meetings on both campuses.)
+
+Having something beyond the undergrad student.
+
+Escalators broken report button?
+
+How does the guy in wheelchair get to school? Does he drive and park? Could be good addition to the persona that he prefers to drive to campus. Might need some instructions on where the entrance to the parking lot is etc.
+
+Weren't sure about Google Calendar or Open Data API.
+
+* Maybe have some favourite locations? So that they don't have to type in every time.
+
+*** Has anyone considered the clubs?
+
+*** How can we be most useful for the next sprint meeting?
+
+At minimum: all buildings that have classrooms should be supported. No mention of clubs.
+
+PO is really leaning to what the noise is like. Or the smell.
+
+For the professor: 
+* How many seats are there? What about the projector? Everything there to plug in own laptop, or need to use their pc?
+
+Crowdsourced information about the experience in that building.
+
+* Delegate building info to the user.
+
+For each feature (Good/bad/non-existent)
+
+* Allen could be a grad student. We're one of the groups that went a little shorter on accessibility. He could care more about dark-mode? 
+
+* Allen could live near Loyola but need to take the bus to get to SGW? Allen needs a little more content.
+
+
+We should use a tool where people can comment. Where people can react.
+
+Retro should be about:
+* How we communicate
+* How do we assign tasks
+* How noisy the communication is
+* Maybe make smaller teams (example of things we might discuss)
+
+Stop: Is what you consider a mistake that you were doing in the previous sprint.
+* We were having meetings without meeting minutes (if someone was late or absent we can't tell them)
+
+Continue: Opposite. After the critisize our mistakes, look back and praise the things that work. What are the strategies that make a difference.
+
+Prioritizing the retro is a "start".
