@@ -205,9 +205,14 @@ We need to address the schedule of the student, the one of the shuttle bus, etc
 
 We should have:
 Professor is a driver
+
 Did we highlight with red shapes the grey nuns building- yes!
+
 The personas include people that would take public transit, our navigation should include the different modes of transport
+
 For ETA, need to account for the time it takes for the next bus to arrive
+
 Can play around with the polling of the api, if they are driving, then they need to get constant updates, but if they are walking, then no need to update as much
+
 
 
