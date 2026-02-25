@@ -159,14 +159,23 @@ Prioritizing the retro is a "start".
 Meeting to review the US based on feedback.
 Assignment of tasks:
 Malcolm: US 1.1
+
 Max: US 1.2 
+
 Amar: US 1.3
+
 Malcolm: US 1.4
+
 Joseph: US 1.5
+
 Yanis: UI mockups - 
+
 Hugo: Sonar Cube Intergration - 
+
 Rim: MockUps
+
 Owen: gone for the sprint with a university event
+
 Sam:  ???
 
 Retrospective will be done both online and offline. Some of us will meet and discuss, others will write their opinions offline in advance due to a busy schedule.
