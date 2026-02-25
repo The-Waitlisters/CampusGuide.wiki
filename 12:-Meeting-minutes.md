@@ -184,11 +184,8 @@ Retrospective will be done both online and offline. Some of us will meet and dis
 
 AT issues:
 Put the gifs on the AT issues, it will make it easier for him to see
-
 The acceptance test are missing criteria steps to be accepted (make it a checklist)
-
 Needs to be a series of steps
-
 He wants us to clarify the difference between AT-1 and AT-3 so that it is clearer
 
 For US-1.5
@@ -200,26 +197,17 @@ Remove the second popup on the screen, they have the same info for rn, could eit
 Remove the Montreal  QC
 
 He would want to make it so that the location can be turned on after it is denied, basically to remind the user that they turned it off earlier
-
 He said we could make a red box around the perimeter of the app that warns the user that they are in offline mode
-
 To get AT-4 accepted, we would need to have a “find your pinpoint feature” 
-
 Get rid of the google maps button at the bottom right of the screen
-
 We need to stay ahead in mockups, one sprint ahead 
-
 We need to address the schedule of the student, the one of the shuttle bus, etc
 
 We should have:
 Professor is a driver
-
 Did we highlight with red shapes the grey nuns building- yes!
-
 The personas include people that would take public transit, our navigation should include the different modes of transport
-
 For ETA, need to account for the time it takes for the next bus to arrive
-
 Can play around with the polling of the api, if they are driving, then they need to get constant updates, but if they are walking, then no need to update as much
 
 
