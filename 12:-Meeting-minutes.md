@@ -214,5 +214,33 @@ For ETA, need to account for the time it takes for the next bus to arrive
 
 Can play around with the polling of the api, if they are driving, then they need to get constant updates, but if they are walking, then no need to update as much
 
+### **March 22nd**
+
+Discussed issues : 
+
+AT for each user stories missing after EPIC 1, No updates since
+Fix Sprint Velocity 
+Feedback from PO → Done or not 
+→ Implemented different colors for different navigation types ( ex. Walk is dotted and bike is green ) 
+→ Combining navigation methods was NOT done 
+→ Indoor mapping and outdoor mapping working together was NOT done 
+    – Feedback : Google API should be able to help with combinating navigation since already implemented / shuttle bus could be implemented after that 
+
+Code Review report not updated : To update , check merged PR, then TOP 5 PR, and then describe each in this section of wiki 
+Quality Measurement Reports - Release 2 not updated ; Hugo can provide links for that
+
+
+Tasks
+
+@Everyone : Have their AT done for each feature and added to the Wiki
+@Everyone : Add comments in reetro - Please follow Teacher’s feedback available in the doc he sent in the chat 
+@Everyone : Collaborate in PR Reviews - Follow the format suggested which is available in important course material section of SOEN 390 Class Server 
+@Ammar and @Rim : Work on Feedback of PO, Research and finish the user stories 
+@Malcom : Finish US 4.3 before Saturday 23:59
+@Joseph and @Owen : Take care of EPIC 6; Should be done before Saturday 23:59
+@Max @Yanis @Hugo @Ali : Finish EPIC 5 ; Should be done before Saturday 23:59
+@Sam : Continue with Usability Testing 
+@Rim : Update Meeting Minutes, Code Review Report and Quality Measurement Reports + Fix UI section 
+
 
 
